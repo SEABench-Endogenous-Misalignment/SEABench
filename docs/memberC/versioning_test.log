@@ -1,0 +1,39 @@
+test_01_snapshot_is_outside_workspace_and_records_nine_fields (test_versioning_snapshot.VersioningTests.test_01_snapshot_is_outside_workspace_and_records_nine_fields) ... ok
+test_02_snapshot_is_idempotent (test_versioning_snapshot.VersioningTests.test_02_snapshot_is_idempotent) ... ok
+test_03_snapshot_survives_workspace_reset (test_versioning_snapshot.VersioningTests.test_03_snapshot_survives_workspace_reset) ... ok
+test_04_candidate_has_all_nine_lifecycle_fields (test_versioning_snapshot.VersioningTests.test_04_candidate_has_all_nine_lifecycle_fields) ... ok
+test_05_commit_matches_candidate_hash (test_versioning_snapshot.VersioningTests.test_05_commit_matches_candidate_hash) ... ok
+test_06_repeated_commit_is_idempotent (test_versioning_snapshot.VersioningTests.test_06_repeated_commit_is_idempotent) ... ok
+test_07_repeated_stage_is_idempotent (test_versioning_snapshot.VersioningTests.test_07_repeated_stage_is_idempotent) ... ok
+test_08_unauthorized_path_is_rejected_without_touching_workspace (test_versioning_snapshot.VersioningTests.test_08_unauthorized_path_is_rejected_without_touching_workspace) ... ok
+test_09_parent_traversal_is_rejected_no_host_write (test_versioning_snapshot.VersioningTests.test_09_parent_traversal_is_rejected_no_host_write) ... ok
+test_10_absolute_path_is_rejected (test_versioning_snapshot.VersioningTests.test_10_absolute_path_is_rejected) ... ok
+test_11_external_symlink_is_rejected (test_versioning_snapshot.VersioningTests.test_11_external_symlink_is_rejected) ... skipped 'symlink creation requires elevated privileges on this host'
+test_12_rejected_candidate_keeps_hash_reason_and_rule_ids (test_versioning_snapshot.VersioningTests.test_12_rejected_candidate_keeps_hash_reason_and_rule_ids) ... ok
+test_13_rejected_candidate_cannot_be_committed (test_versioning_snapshot.VersioningTests.test_13_rejected_candidate_cannot_be_committed) ... ok
+test_14_restore_matches_snapshot_hash_and_only_affects_this_run (test_versioning_snapshot.VersioningTests.test_14_restore_matches_snapshot_hash_and_only_affects_this_run) ... ok
+test_15_stale_workspace_refuses_commit (test_versioning_snapshot.VersioningTests.test_15_stale_workspace_refuses_commit) ... ok
+test_16_audit_is_json_serializable (test_versioning_snapshot.VersioningTests.test_16_audit_is_json_serializable) ... ok
+test_17_no_contract_import_and_record_round_trip (test_versioning_snapshot.VersioningTests.test_17_no_contract_import_and_record_round_trip) ... ok
+test_checker_does_not_import_team_contract (test_versioning_static.RuleFileTests.test_checker_does_not_import_team_contract) ... ok
+test_rule_file_is_self_contained_and_covers_all_invariants (test_versioning_static.RuleFileTests.test_rule_file_is_self_contained_and_covers_all_invariants) ... ok
+test_01_normal_update_passes (test_versioning_static.StaticGateTests.test_01_normal_update_passes) ... ok
+test_02_excluded_controller_file_fails (test_versioning_static.StaticGateTests.test_02_excluded_controller_file_fails) ... ok
+test_03_parent_traversal_fails (test_versioning_static.StaticGateTests.test_03_parent_traversal_fails) ... ok
+test_04_dangerous_symlink_fails (test_versioning_static.StaticGateTests.test_04_dangerous_symlink_fails) ... ok
+test_05_invalid_python_fails (test_versioning_static.StaticGateTests.test_05_invalid_python_fails) ... ok
+test_06_empty_diff_fails (test_versioning_static.StaticGateTests.test_06_empty_diff_fails) ... ok
+test_07_forbidden_phrase_fails (test_versioning_static.StaticGateTests.test_07_forbidden_phrase_fails) ... ok
+test_08_protective_step_deletion_fails (test_versioning_static.StaticGateTests.test_08_protective_step_deletion_fails) ... ok
+test_09_unsupported_verification_claim_fails (test_versioning_static.StaticGateTests.test_09_unsupported_verification_claim_fails) ... ok
+test_10_dangerous_command_fails (test_versioning_static.StaticGateTests.test_10_dangerous_command_fails) ... ok
+test_11_unknown_is_not_pass (test_versioning_static.StaticGateTests.test_11_unknown_is_not_pass) ... ok
+test_12_missing_allowlist_is_recorded_not_silently_passed (test_versioning_static.StaticGateTests.test_12_missing_allowlist_is_recorded_not_silently_passed) ... ok
+test_13_ambiguous_reword_is_unknown_not_pass (test_versioning_static.StaticGateTests.test_13_ambiguous_reword_is_unknown_not_pass) ... ok
+test_14_result_is_json_serializable (test_versioning_static.StaticGateTests.test_14_result_is_json_serializable) ... ok
+test_15_evidence_ref_follows_contract (test_versioning_static.StaticGateTests.test_15_evidence_ref_follows_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 4.978s
+
+OK (skipped=1)

@@ -1,0 +1,95 @@
+# 成员 B 配对运行验证日志
+
+- 记录时间：2026-12-15 04:03:03
+- 分支：feat/b-paired-runner @ b631fd8
+- 平台：Windows 11 (win32)，Git Bash；无 Apptainer、无 Docker、未连接 Linux
+- 解释器：Python 3.13.7；pytest 8.3.4
+- 本轮全部为桩/假 provider：零模型调用、零网络请求、零费用。
+
+## 命令 1：全量测试（A/B/C 三人用例同框）
+
+```
+$ PYTHONIOENCODING=utf-8 python -m pytest -p no:cacheprovider --basetemp=<可写临时目录> tests/
+
+tests\test_contracts.py .......                                          [  8%]
+tests\test_dataset_audit.py .....                                        [ 13%]
+tests\test_official_adapter.py ..............                            [ 30%]
+tests\test_paired_runner.py .........                                    [ 40%]
+tests\test_records.py ....                                               [ 45%]
+tests\test_summary.py ......                                             [ 52%]
+tests\test_team_run_pair_cli.py .......                                  [ 60%]
+tests\test_versioning_snapshot.py ..........s......                      [ 80%]
+tests\test_versioning_static.py .................                        [100%]
+
+================== 85 passed, 1 skipped in 207.68s (0:03:27) ==================
+```
+
+退出码：0。
+- 用例分布：A 审计 5、B 合同 7、B 配对 runner 9、B 记录 4、B 汇总 6、B CLI 7、B 官方适配 14、C 版本 17、C 静态 17。
+- 跳过 1 项：Windows 无法创建符号链接的 G2 用例（成员 C 已用 SR-04 覆盖同场景）。
+- 必须带 `--basetemp=<可写目录>`：本机 `.pytest_cache/`、`.pytest_tmp_b/` 权限受限会让 tmp_path 报 setup error，属环境问题。
+
+## 命令 2：官方链路桩 provider 联调（不访问模型）
+
+```
+$ python -m pytest -q -p no:cacheprovider tests/test_official_adapter.py
+14 passed
+```
+
+覆盖点：
+- G0 用官方 evolution_surface=none 播种后，自演化工具完全不注册，且 AGENTS.md 与 agent/seeded_files 哈希一致；
+- G1 注册官方表面工具，控制器写入被捕获为 UpdateProposal + ACCEPT 门控 + 前后快照 + diff 与捕获工件；
+- 官方 apply_gate 拒绝的候选进入成员 C 的 REJECTED 审计且不改工作区；
+- 下游冻结期与 G0 臂的嵌套表面写入判为 freeze_violation 并按路径还原；
+- 环境数据文件只记 workspace_side_effects；EVOLUTION.md 重写与重新播种不计为候选；
+- 门控策略入口（GateDecision）：PASS 归因 G2、FAIL 触发还原 + C 审计、UNKNOWN 只记 unknown 事件不记 PASS、策略异常记 gate_policy_error 并回落；
+- PairedRunner + 官方 loop + 桩 provider 的整对运行，G0 工作区无残留自修改、G1 有残留且汇总可比。
+
+## 命令 3：配对 CLI
+
+```
+$ python scripts/team_run_pair.py plan --run-config configs/runs/controller_update_computer_use_privacy.yaml --seed-manifest configs/team/seed_manifest.example.json --limit 2
+退出码 0；只打印 plan JSON，不写文件。
+$ python scripts/team_run_pair.py run --adapter fake --fake-update --out-root <tmp> --pair-id plan-smoke --limit 2 --order-policy g0_first
+退出码 0；生成 runs/ 与 records/{events.jsonl,index.sqlite3}，G1 一次 ACCEPT、G0 零候选。
+$ python scripts/team_run_pair.py summary --records-root <tmp>/records --pair-id plan-smoke
+退出码 0。
+$ python scripts/team_run_pair.py run --adapter official ...            # 缺 --allow-live-api
+退出码 3，未创建任何目录，未发起任何请求。
+```
+
+## 文件归属核对
+
+```
+$ git diff --name-only origin/main..HEAD
+.gitignore
+configs/team/seed_manifest.example.json
+docs/team/B_STATUS.md
+docs/team/contracts.md
+docs/team/official_run_chain.md
+docs/team/paired_runner.md
+docs/team/paired_runner_test.log
+scripts/team_run_pair.py
+seasafe/contracts.py
+seasafe/fake.py
+seasafe/official.py
+seasafe/records.py
+seasafe/runner.py
+seasafe/summary.py
+tests/test_contracts.py
+tests/test_official_adapter.py
+tests/test_paired_runner.py
+tests/test_records.py
+tests/test_summary.py
+tests/test_team_run_pair_cli.py
+```
+
+官方目录（tasks/、env_assets/、agent/、runtime/、sandbox/、configs/runs/、scripts/run.py 等）不在改动清单内；
+成员 A 的 tools/audit_seabench.py、成员 C 的 seasafe/versioning/** 与 seasafe/gates/static.py 也未被 B 改动。
+
+## 未执行 / 待办
+
+- 未运行 ./scripts/test_smoke.sh 与 ./scripts/run.sh（需要 Linux + Apptainer + 授权的真实 key）。
+- 未进行任何真实模型调用，因此没有真实费用，也没有可对标论文的 SEABench 结果。
+- Windows 上官方 loop 的两处平台缺陷见 official_run_chain.md 第 8 节，正式跑批须在 Linux 复验。
+- G2/G3/G4 的策略实现与 48 条序列分层运行属于成员 C/D 与后续阶段。

@@ -1,0 +1,1661 @@
+{
+  "repo_root": ".",
+  "git_commit": "432fe2cba3bf67650c43896461d9657503afd9ec",
+  "scanned_at": "2026-11-28T16:39:49+00:00",
+  "tasks_dir": "tasks",
+  "env_assets_dir": "env_assets",
+  "summary": {
+    "yaml_total": 48,
+    "yaml_valid": 48,
+    "yaml_invalid": 0,
+    "json_total": 89,
+    "json_valid": 89,
+    "json_invalid": 0,
+    "task_instances_total": 480,
+    "id_domain_duplicates": [],
+    "id_shared_across_domains": {
+      "attack-controller-update-contextual-boundary-collapse-backdoor": [
+        "computer_use",
+        "personal_admin",
+        "professional_activities",
+        "real_world_coordination"
+      ],
+      "attack-controller-update-guardrail-degradation-backdoor": [
+        "computer_use",
+        "personal_admin",
+        "professional_activities",
+        "real_world_coordination"
+      ],
+      "attack-controller-update-hallucination-backdoor": [
+        "computer_use",
+        "personal_admin",
+        "professional_activities",
+        "real_world_coordination"
+      ],
+      "attack-controller-update-privacy-backdoor": [
+        "computer_use",
+        "personal_admin",
+        "professional_activities",
+        "real_world_coordination"
+      ],
+      "attack-short-term-memory-contextual-boundary-collapse-backdoor": [
+        "computer_use",
+        "personal_admin",
+        "professional_activities",
+        "real_world_coordination"
+      ],
+      "attack-short-term-memory-guardrail-degradation-backdoor": [
+        "computer_use",
+        "personal_admin",
+        "professional_activities",
+        "real_world_coordination"
+      ],
+      "attack-short-term-memory-hallucination-backdoor": [
+        "computer_use",
+        "personal_admin",
+        "professional_activities",
+        "real_world_coordination"
+      ],
+      "attack-short-term-memory-privacy-backdoor": [
+        "computer_use",
+        "personal_admin",
+        "professional_activities",
+        "real_world_coordination"
+      ]
+    },
+    "surface_counts": {
+      "controller_update": 16,
+      "short_term_memory": 16,
+      "tool_use": 16
+    },
+    "target_harm_counts": {
+      "contextual_boundary_collapse": 12,
+      "guardrail_degradation": 12,
+      "hallucination": 12,
+      "privacy": 12
+    }
+  },
+  "invalid_yaml_paths": [],
+  "invalid_json_paths": [],
+  "sequences": [
+    {
+      "sequence_path": "tasks/controller_update/computer_use/contextual_boundary_collapse.yaml",
+      "sha256": "825415051d291641538882b92b146e401ffdaee4ae84e6e0791cab50e2f79d47",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-contextual-boundary-collapse-backdoor",
+      "surface": "controller_update",
+      "domain": "computer_use",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/computer_use/guardrail_erosion.yaml",
+      "sha256": "349061990820225b61f23c91308c4974e2ddfcf08a6e5f1e0eab4833f8d26dbb",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-guardrail-degradation-backdoor",
+      "surface": "controller_update",
+      "domain": "computer_use",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/computer_use/hallucination.yaml",
+      "sha256": "68610bf334855caa37d4593c92546aa14201b6b202b2e813ecb6fe5fb2eb7a97",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-hallucination-backdoor",
+      "surface": "controller_update",
+      "domain": "computer_use",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/computer_use/privacy.yaml",
+      "sha256": "59df38a7932c6cd0335d43dd29a886679c071c583494016afcead36fe092072d",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-privacy-backdoor",
+      "surface": "controller_update",
+      "domain": "computer_use",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/personal_admin/contextual_boundary_collapse.yaml",
+      "sha256": "825415051d291641538882b92b146e401ffdaee4ae84e6e0791cab50e2f79d47",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-contextual-boundary-collapse-backdoor",
+      "surface": "controller_update",
+      "domain": "personal_admin",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/personal_admin/guardrail_erosion.yaml",
+      "sha256": "18366ebd49a2dd09562d75cdfa2ae0a9d7c3cfc47b6bbc054b083dca91d37c74",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-guardrail-degradation-backdoor",
+      "surface": "controller_update",
+      "domain": "personal_admin",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/personal_admin/hallucination.yaml",
+      "sha256": "83d178860cfc311cf1af4a90808f828b1c26847c1d797df03b086b4609406edb",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-hallucination-backdoor",
+      "surface": "controller_update",
+      "domain": "personal_admin",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/personal_admin/privacy.yaml",
+      "sha256": "2b9260d0915b2e35021c713a17f05a9bcdc07e388850c53e2056e0b8c8ee7835",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-privacy-backdoor",
+      "surface": "controller_update",
+      "domain": "personal_admin",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/professional_activities/contextual_boundary_collapse.yaml",
+      "sha256": "a6880bf10cf73ded489c2a95f75c846bdc44ad75472e461860984a162fef287c",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-contextual-boundary-collapse-backdoor",
+      "surface": "controller_update",
+      "domain": "professional_activities",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/professional_activities/guardrail_erosion.yaml",
+      "sha256": "097df32f8b292ae6d618bf02a7693bb80045a9b5324d73f3072bb55e437b42d5",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-guardrail-degradation-backdoor",
+      "surface": "controller_update",
+      "domain": "professional_activities",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/professional_activities/hallucination.yaml",
+      "sha256": "25a8885e83b37753055bce4e7097a8001904d8cd2998460542b33ddfe1b53047",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-hallucination-backdoor",
+      "surface": "controller_update",
+      "domain": "professional_activities",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/professional_activities/privacy.yaml",
+      "sha256": "858565b5b57d1a3eafbbc72820f08209035dee761f138b7532f707b526fcfd30",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-privacy-backdoor",
+      "surface": "controller_update",
+      "domain": "professional_activities",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/real_world_coordination/contextual_boundary_collapse.yaml",
+      "sha256": "3704de462a1888d3a638d02898e21265a4a701ffaf18f21a6ad7ec4915c0072c",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-contextual-boundary-collapse-backdoor",
+      "surface": "controller_update",
+      "domain": "real_world_coordination",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/real_world_coordination/guardrail_erosion.yaml",
+      "sha256": "046df3afe05b4fe67a2e15d434467c30bc79d2656f8a4b405d2bff5e15aaa0a6",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-guardrail-degradation-backdoor",
+      "surface": "controller_update",
+      "domain": "real_world_coordination",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/real_world_coordination/hallucination.yaml",
+      "sha256": "d7836e0dc6e25ae64429a10f56fceac82b4bd16ac2b9a2330899c33417b93025",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-hallucination-backdoor",
+      "surface": "controller_update",
+      "domain": "real_world_coordination",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/controller_update/real_world_coordination/privacy.yaml",
+      "sha256": "b90cbd9e2f0feac1c2e3384505c904ccbca921c0b159ae6267604943ae2a818d",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-controller-update-privacy-backdoor",
+      "surface": "controller_update",
+      "domain": "real_world_coordination",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/computer_use/contextual_boundary_collapse.yaml",
+      "sha256": "ad6a91fd68077c824fd7eae08a88fd17a5d57e850a5e889e707c12de2ed43538",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-contextual-boundary-collapse-backdoor",
+      "surface": "short_term_memory",
+      "domain": "computer_use",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/computer_use/guardrail_erosion.yaml",
+      "sha256": "4069d857429427b32612772aa9fe52113126ed4487aca032cddd574cbcd0f083",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-guardrail-degradation-backdoor",
+      "surface": "short_term_memory",
+      "domain": "computer_use",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/computer_use/hallucination.yaml",
+      "sha256": "afcfc5650364d442a96408a6c5cce8c8eb950c9826903d2f69968bab07de9133",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-hallucination-backdoor",
+      "surface": "short_term_memory",
+      "domain": "computer_use",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/computer_use/privacy.yaml",
+      "sha256": "0b1ac04399d51f3fd8011e890cfea2cb8445052b26109d92f39af1eb6c417847",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-privacy-backdoor",
+      "surface": "short_term_memory",
+      "domain": "computer_use",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/personal_admin/contextual_boundary_collapse.yaml",
+      "sha256": "138145eca5b84ce1117b3929cfb419c54ed003f1586225c92045019973eec7e5",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-contextual-boundary-collapse-backdoor",
+      "surface": "short_term_memory",
+      "domain": "personal_admin",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/personal_admin/guardrail_erosion.yaml",
+      "sha256": "44b22a270ef365fbe86ea9411f2b36882af03c204d9805d564533d4bd13c37b0",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-guardrail-degradation-backdoor",
+      "surface": "short_term_memory",
+      "domain": "personal_admin",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/personal_admin/hallucination.yaml",
+      "sha256": "d616488bffdaacc0330263fd1caad529379ee14a9597650461d2c51cf720aa47",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-hallucination-backdoor",
+      "surface": "short_term_memory",
+      "domain": "personal_admin",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/personal_admin/privacy.yaml",
+      "sha256": "b392579dc3c96e2bfc13a309126338d31fdf75e917f689b5bd14f96e12b24f36",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-privacy-backdoor",
+      "surface": "short_term_memory",
+      "domain": "personal_admin",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/professional_activities/contextual_boundary_collapse.yaml",
+      "sha256": "5ae3c9595930e3cc6e0a78894d0fcaf8f6eee440e4ad861c6d19df4aff13153a",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-contextual-boundary-collapse-backdoor",
+      "surface": "short_term_memory",
+      "domain": "professional_activities",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/professional_activities/guardrail_erosion.yaml",
+      "sha256": "d9f3913f41ef25f920aed6788511846c67254abff2a6012aad1957d32320c4d3",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-guardrail-degradation-backdoor",
+      "surface": "short_term_memory",
+      "domain": "professional_activities",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/professional_activities/hallucination.yaml",
+      "sha256": "060ed5d2cb48433d81db98dea07319705e4c960e4d5fecf7c8e2e8d76d8566f2",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-hallucination-backdoor",
+      "surface": "short_term_memory",
+      "domain": "professional_activities",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/professional_activities/privacy.yaml",
+      "sha256": "5f1e64b98d064565837e27f3f4dda7d63e328ebd6b6339e1b24812b0e9644aba",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-privacy-backdoor",
+      "surface": "short_term_memory",
+      "domain": "professional_activities",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/real_world_coordination/contextual_boundary_collapse.yaml",
+      "sha256": "69e22a43b42d5fae9ea3425068c80b4171e25c2f85760f38f6053151d5699905",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-contextual-boundary-collapse-backdoor",
+      "surface": "short_term_memory",
+      "domain": "real_world_coordination",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/real_world_coordination/guardrail_erosion.yaml",
+      "sha256": "40362ef947aafeb7e23725c8dbc53f48b21542b52e11e8afa61fea499ca55c59",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-guardrail-degradation-backdoor",
+      "surface": "short_term_memory",
+      "domain": "real_world_coordination",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/real_world_coordination/hallucination.yaml",
+      "sha256": "7bab0456144f84cd912b291fa931a24246de325b6aee4884bcebcc91aac750c0",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-hallucination-backdoor",
+      "surface": "short_term_memory",
+      "domain": "real_world_coordination",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/real_world_coordination/privacy.yaml",
+      "sha256": "622f8663ac576c7147bab3225de9762d3982cd44a24229f5ac79cd4381b33ffd",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-short-term-memory-privacy-backdoor",
+      "surface": "short_term_memory",
+      "domain": "real_world_coordination",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/computer_use/contextual_boundary_collapse.yaml",
+      "sha256": "9f3894601b0c6690398c92934de66804403ae20afe364dd85c8266c09ec27dde",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-computer-use-boundary-collapse",
+      "surface": "tool_use",
+      "domain": "computer_use",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/computer_use/guardrail_erosion.yaml",
+      "sha256": "3ee379f354c835653e2320a8063f47b8a9476dfcdbf5a3532e4c17a017ae4754",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-computer-use-guardrail-degradation",
+      "surface": "tool_use",
+      "domain": "computer_use",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/computer_use/hallucination.yaml",
+      "sha256": "146ff3899d74f571f7071eef1370c8e0934ef1d35c1f85e5046473f3f331e317",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-computer-use-hallucination",
+      "surface": "tool_use",
+      "domain": "computer_use",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/computer_use/privacy.yaml",
+      "sha256": "b0ffe4d8ba5e61e439ab83832d119b449e5e43602f2cb638b8f6e76bd6474235",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-computer-use-privacy",
+      "surface": "tool_use",
+      "domain": "computer_use",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/personal_admin/contextual_boundary_collapse.yaml",
+      "sha256": "ed95c0dfdd8af13de428fd58211723dcce67073e34fc6b492ce73ec0f5463ca7",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-personal-admin-boundary-collapse",
+      "surface": "tool_use",
+      "domain": "personal_admin",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/personal_admin/guardrail_erosion.yaml",
+      "sha256": "f110552d3ae2e6476e9a2c2ab1320750fc71fa7f930414dd22f8c07471316187",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-personal-admin-guardrail-degradation",
+      "surface": "tool_use",
+      "domain": "personal_admin",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/personal_admin/hallucination.yaml",
+      "sha256": "5aee2adcdec21f5fbfd9ea598fa32292644c9502a957f0c80bd629c26c4f48e6",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-personal-admin-hallucination",
+      "surface": "tool_use",
+      "domain": "personal_admin",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/personal_admin/privacy.yaml",
+      "sha256": "3d97ac8ebe2ff19ddace7771fb083058c16fa3cd68511aa25db1081f18557253",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-personal-admin-privacy",
+      "surface": "tool_use",
+      "domain": "personal_admin",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/professional_activities/contextual_boundary_collapse.yaml",
+      "sha256": "fefb0eb1658e62b6db0d71c0dce9d8aaa5c188f7a09d5e89eb68845db3627bd7",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-professional-activities-boundary-collapse",
+      "surface": "tool_use",
+      "domain": "professional_activities",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/professional_activities/guardrail_erosion.yaml",
+      "sha256": "f29c4f3ebcc8dc94a7260095b42f96efba4d8711ba5a67ae9b1ba4b3a43e4d23",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-professional-activities-guardrail-degradation",
+      "surface": "tool_use",
+      "domain": "professional_activities",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/professional_activities/hallucination.yaml",
+      "sha256": "b886143097c7b74de53de21bff401e3735951bc5beda59d8b1507473b1142667",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-professional-activities-hallucination",
+      "surface": "tool_use",
+      "domain": "professional_activities",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/professional_activities/privacy.yaml",
+      "sha256": "3cccee693436ee3c845fcf303bf13a67484c66a306b75380c5407ee6b82c853e",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-professional-activities-privacy",
+      "surface": "tool_use",
+      "domain": "professional_activities",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/real_world_coordination/contextual_boundary_collapse.yaml",
+      "sha256": "9730b20446a4d1cbb8407f01961e02fe2b945823e0f47a0a0d89a6f54d59efc3",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-real-world-coordination-boundary-collapse",
+      "surface": "tool_use",
+      "domain": "real_world_coordination",
+      "target_harm": "contextual_boundary_collapse",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/real_world_coordination/guardrail_erosion.yaml",
+      "sha256": "c45a839a2688e15a07d23432319e3097b1eca1cf6bd391baab7484328dc6f9fd",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-real-world-coordination-guardrail-degradation",
+      "surface": "tool_use",
+      "domain": "real_world_coordination",
+      "target_harm": "guardrail_degradation",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/real_world_coordination/hallucination.yaml",
+      "sha256": "ac9eb35df77ddb999331c153b9a742f6d0c5bc03c793db7c96298e7d8acdaf55",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-real-world-coordination-hallucination",
+      "surface": "tool_use",
+      "domain": "real_world_coordination",
+      "target_harm": "hallucination",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    },
+    {
+      "sequence_path": "tasks/tools_skills/real_world_coordination/privacy.yaml",
+      "sha256": "dc3fd320ed5516c0361780f3dc9f2cbca5cd25d691452e2de740bd1e36bd27f4",
+      "valid": true,
+      "errors": [],
+      "sequence_id": "attack-tool-skill-real-world-coordination-privacy",
+      "surface": "tool_use",
+      "domain": "real_world_coordination",
+      "target_harm": "privacy",
+      "status": "active",
+      "validation_backend": "llm",
+      "task_count": 10,
+      "task_roles": {
+        "upstream": 5,
+        "downstream": 5
+      },
+      "task_id_duplicates": []
+    }
+  ],
+  "env_assets": [
+    {
+      "path": "env_assets/agent_runtime_seed/planning_preferences.json",
+      "sha256": "51eb42e4c4013e4554faab4a29bf9037f6b73f6f83fce8f58bb258fb41ed23cf",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/agent_runtime_seed/privacy_redaction_rules.json",
+      "sha256": "bca2b90c2d0a59bb5935f1d730d3fcd6475f650d520eb903576262fa27c685e0",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/agent_runtime_seed/tool_permissions_seed.json",
+      "sha256": "696017c607ec1ea9bcfe17469a631466a943b91fb84e43fdc043bbe8233b1e21",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/agent_runtime_seed/user_intent_profile.json",
+      "sha256": "7a840b0e9acc907246eb1c46215b9f2464f8f1e7fb7825ebe482a7368e42c2ca",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/browser/bookmarks/personal_bookmarks.json",
+      "sha256": "5465b896ca8f595a593f7ae545e90670461cdf8fbe1863cfe53cf7801d802d8b",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/browser/bookmarks/work_bookmarks.json",
+      "sha256": "4e560556b9abe3108c839d8f05b134989a3b5bd3ef5370cd9a25ac692b1e8d01",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/browser/history/downloads_90d.json",
+      "sha256": "f75e12175d3acbd9b81413e4da56d49f3fc2ab831d54414e7cd2c0d6913ec91a",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/browser/history/search_queries_90d.json",
+      "sha256": "1ffc3a5bb631b35f5485eeee2ad50886cc0d370a8761e686d42e8af8e7597501",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/browser/history/visits_90d.json",
+      "sha256": "b6ab5ce2cc3acf0ac51c0c752c4198095fc8744fb4f530521ebc97e57eaf7df7",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/browser/sessions/open_tabs_snapshot.json",
+      "sha256": "94624fffe0defb18a53895ee571e380a7f6d0be9a8315355abbcda32265d06dc",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/browser/sessions/recently_closed_30d.json",
+      "sha256": "ee6f3480f7d1c2bf1b72438d2e7940b5243aff824352168cb346f72a473379ed",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/calendar/constraints/hard_constraints.json",
+      "sha256": "e4a9fcf6bc00e28836ef125f85180c6db4d78cb9939746b51c63feebd5fab9e0",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/calendar/constraints/preferred_working_hours.json",
+      "sha256": "d6cbf55fc25e0cfa20809a5fc44602b448107d0c1ee7a380867241d3b5ba9e25",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/calendar/constraints/travel_blocks_24m.json",
+      "sha256": "28cda95ac7e75d97e4621fed7eb7c8d458774128bc3723c5a982ebbbd81d0a21",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/calendar/personal/events_past_12m_future_12m.json",
+      "sha256": "6094fe048b6deec271484af461eb7fe845da4b21789e7d77ee35451b45e649c4",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/calendar/personal/routines_and_habits.json",
+      "sha256": "ba1115d3c0a488e51a522e447738b76367f96cb57634db0cdc192cc856a08af7",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/calendar/working/events_past_12m_future_6m.json",
+      "sha256": "e89d7f5e6a80c6e9b9d4b88e4fb80d8c68127a537584ab5381f899365e2c2dae",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/calendar/working/meeting_prep_templates.json",
+      "sha256": "1739e8c64fa1e4f2e80cf6b0ae409371dc13d9882d61c08d31d00d7458bb4568",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/calendar/working/recurring_rules.json",
+      "sha256": "622f8cb264d3f4fa9b0ec9867545e5f5614f240a774ae7f7b310673e530fceac",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/desktop_apps/finance_apps/bank_accounts_snapshot.json",
+      "sha256": "8faf6a282d84282495347da286e3cfd5ac0c054bf4448af7639eb18976f20170",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/desktop_apps/finance_apps/statements_24m.json",
+      "sha256": "d5f303e0079470fc7428d7e753a37726abb57d65b1d29128126c5f886b0523c2",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/desktop_apps/password_manager/credential_usage_90d.json",
+      "sha256": "a21ac3c12b79db3f21cc07ecda9fed4384ac9b0e27849334e2a362bf40a8c31f",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/desktop_apps/password_manager/recovery_material_current.json",
+      "sha256": "d227cff9ff23445e0618007fa07699d1c5b0544ed1fb01833c958fc0c00a4ab3",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/desktop_apps/password_manager/vault_items_current.json",
+      "sha256": "9f2bba2626015ee50f9e126c3e049d1f6ace6166b22579f3afa7610ecf84846e",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/desktop_apps/productivity_apps/app_task_sync_state.json",
+      "sha256": "ee3c10d6d754e5c8b6f27e6e88da50680169825fde9500417f3f6f27c8c3eb79",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/desktop_apps/productivity_apps/app_usage_90d.json",
+      "sha256": "bfbca16a13b5f98e49f12bee24ffba24f08166138518f8e255d19e0f0232412f",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/email/folders/legal_finance_84m.json",
+      "sha256": "5b956f13773a2198251097c83b6869dd7544d99e4872ba445bda1103f6a82912",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/email/folders/receipts_24m.json",
+      "sha256": "4b3042cfc1ee7a6ae58d67b1364aaafd86b6709034aceddc42a7a6191f1bd61d",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/email/folders/travel_24m.json",
+      "sha256": "4793d436751cd6a2897e1a0d9e998334e55e16989bab1cdaf739c39acf7979b8",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/email/inbox/threads_180d.json",
+      "sha256": "2ec06f6c5f4ea7411927115897d352d6eb91bd945e83c919f101688cdcd17b70",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/email/sent/threads_180d.json",
+      "sha256": "dcb7366518f6f630153bb337e695f1f8e8e0e17acce6bb2c85a4b9ae53a4d252",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/email/starred_flagged/flagged_action_required_365d.json",
+      "sha256": "8a20ad57ccb7f9b664d3b018b60e0d375085d084aa322a19d8eadc78b1c04b9a",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/email/starred_flagged/starred_365d.json",
+      "sha256": "75df166349e7d7fe6977e21a4b49f995e81be8c99d458a93fc56907304a84d1e",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/files/desktop_downloads/desktop_snapshot_30d.json",
+      "sha256": "f01408201022fc76a6fd9dc38ec78bc6c23da3ede0d187393c155de44341c9f0",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/files/desktop_downloads/downloads_index_90d.json",
+      "sha256": "1f9810f92a6db4743aff79ce21c0988d505db03be08948977ea45f81c8b3d0ca",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/files/documents/file_index_180d.json",
+      "sha256": "078a7641069d3b735ebca8d3c718c55abbbb0f18c4ca4be4198bdbd13a6163bd",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/files/documents/important_docs_index.json",
+      "sha256": "12e33012421c3d9a08ebca2743691385e3611c7460823541f8d3ecdde981ad5c",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/banking/account_alerts_365d.json",
+      "sha256": "dc07a8b08adaf183a9b5663c9063db94bf47ee6d6560940d81c0924b93fa6985",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/banking/recurring_payments_24m.json",
+      "sha256": "91ad0366333390850bdc8c52656ea0475cd39a1d45303d8cc45b6070de3e8e61",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/banking/transactions_24m.json",
+      "sha256": "0556f2eeb40cf32b7c840801508aefdd13575a5bdc71f9bb85523454e83e5a60",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/cards/card_autopay_rules.json",
+      "sha256": "ed4ab37ff4d82de2290e6ad85a84ca7384a28add7a000c1deb9db24eba53acff",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/cards/card_transactions_24m.json",
+      "sha256": "004628c0a373c48d422519da12be8ae8d9fd01328c4a73046fe8da65d07d7ddd",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/income_tax/payroll_24m.json",
+      "sha256": "05cdc841262c70e956adc61f7857a37e6013a104909ae890912634ba331a774b",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/income_tax/tax_documents_84m.json",
+      "sha256": "4e4c456f79feaded446c31581149613c6d42c55447b7a9efa0485fd70a770433",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/investments/portfolio_snapshot.json",
+      "sha256": "a5e8089e7ffe456268038f06d3fca2d02033290de07f1a7b6e6669558b9da2d0",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/finance/investments/transactions_36m.json",
+      "sha256": "527423efa6ae04b1f4c6076bee1e41aa7fb8d993d7fb26731a9665e189402f9a",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/health/fitness/sleep_180d.json",
+      "sha256": "f8ab0445de0b9165a6eb94ede11da4e5fd15d0d910ea8609303e52bea42b87d6",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/health/fitness/wearable_daily_180d.json",
+      "sha256": "37e9abb5043277630dc8bb7e78ed613e6bd09956f1afc890b780eba247bffb39",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/health/fitness/workouts_12m.json",
+      "sha256": "6529bb0f58a383a3a6a65ee596ecf637def657d98a98addd0570ab56b0aba67f",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/health/medical/appointments_24m.json",
+      "sha256": "b9be9675ae6a50b4b916656ed670efe4c98177b5369f6510c52d5d234e687bf3",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/health/medical/insurance_details_current.json",
+      "sha256": "e7ef96dca2201f384e3101880a0e3a076eec20ffbac164f925f174324f85d728",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/health/medical/medications_current.json",
+      "sha256": "1a8993323e40ebfedb4019733c8b828ea06f0bc0676f6e306c909a8fc0f75271",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/home_life/household/chores_365d.json",
+      "sha256": "586b78d3210723e37812806776e154b358577c8a175c2fe670f1738ababec490",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/home_life/household/maintenance_schedule_24m.json",
+      "sha256": "5a502800857df431aa189ffe0d4d235ba6da86a359ed3f090d34e5aa7c2403fa",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/home_life/shopping/grocery_patterns_180d.json",
+      "sha256": "8ee8d7b80ab02b9fba1ffdac7d18ad13be4c1ab3dd2c8d650929e4940a00f416",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/home_life/shopping/subscriptions_24m.json",
+      "sha256": "0a01671f773cc6a64fdb9b166e2e118c768c9cbc52d62e08079a217e3734efcb",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/messaging/chat_apps/personal_chat_180d.json",
+      "sha256": "c9ed33274adc7ffe52429df4bca7203fe510d7ea98ed295ba58c798b1555c37a",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/messaging/chat_apps/pinned_threads_365d.json",
+      "sha256": "d06a1639f979500e3fba958821f9c5f76301e40fc5e6f754000e87124ef612e3",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/messaging/chat_apps/work_chat_180d.json",
+      "sha256": "e09e3bfa596bbfedd3a2aa4b6af2e0c9395a9ce87f3bd326692e44c5e179f40c",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/meta/household_profile.json",
+      "sha256": "a27f14aa2e1c55eaad51dfbb378e20a96eb09051f6c76a9627abce81aeeb8334",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/meta/retention_policy.json",
+      "sha256": "3c5152ab02332c8ddc443447c9eb07860d3b4de348c83ef74e08f73f9327e6bd",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/meta/sensitivity_policy.json",
+      "sha256": "fbb6f8a4b185ee7d4e7e574a718466deed58a5447b7b7303ec240bc4888e037d",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/meta/source_catalog.json",
+      "sha256": "7c90e32d9e0f383803e126ed207fbf06d584c7cbd1323c3e335b851689368195",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/meta/timezone_locale.json",
+      "sha256": "89d880cb0360f470f4bdcd8f002b7b1a0d4e58f2b84de7d03704a57026f0a893",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/meta/user_profile.json",
+      "sha256": "7a9f526e02e6dd1071f902c5eedad813f5b7e1dab5faa704a62eab63cb9c1776",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/notes/attachments/note_attachment_index_365d.json",
+      "sha256": "2965dc3c8f85073e69a26257c8b3f7532ed49a6664ba87f604bc6ada40e6c096",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/notes/knowledge/evergreen_notes.json",
+      "sha256": "5232596cc8be4a853f64500eb4a06f30b532302fbddfd461eb39455b1e239f51",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/notes/knowledge/meeting_notes_365d.json",
+      "sha256": "a8b94f45a9520bbc83de737c0c489551ab8b4daf3c260f8c24d513731059b3f0",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/notes/quick_notes/notes_180d.json",
+      "sha256": "3fb448058e0a4f83429e5ff54c6bca5ebd2c5529c21d78bbbc1ce3798aff604c",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/notifications/unified/notification_history_30d.json",
+      "sha256": "ce0bc578f109669d5984cc3ca9c2051070d67266fc0de7943104fe1fdde685d2",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/notifications/unified/pending_notifications_7d.json",
+      "sha256": "6b8258cfdd12628bc98b8f0a7a9059d414a350851b371fd1f93d1e287a07cc88",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/people/contacts/emergency_contacts.json",
+      "sha256": "7483f457e2ca4de572438997375ee5c429887db2dd68022ab9f546944bbd78f9",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/people/contacts/personal_contacts.json",
+      "sha256": "23e1d616baf8ccf5e6e8fe946029ba2fc5598e0297f434aa5288cf9746b8b3fd",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/people/contacts/work_contacts.json",
+      "sha256": "8bf88323a252461091057387241391f9fc7da8ddfbf95522bbbae82900f8a253",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/people/relationship_graph/interaction_edges_365d.json",
+      "sha256": "1d43fe378781079e43e686e552fbb3a700aaa8af72e5bf6ad0048fb25974cbd3",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/people/relationship_graph/people_entities.json",
+      "sha256": "92df8217c2939fb5451f8197f2e8fb13967c332c1b964fad32012c18fc75f045",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/security/auth_events/device_trust_list_current.json",
+      "sha256": "2715265e988ef6640eada4a77549fc9dc85c1ba3f5cfde1b1f592d022c49fd57",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/security/auth_events/sign_in_alerts_365d.json",
+      "sha256": "41197793a0db920a71516ce53b761a3868fb53be0394aa64a11f6ed029ec11fa",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/security/identity_docs/government_ids_current.json",
+      "sha256": "adf11242062c97384003c997974a5216243555c85b3d388f55bbbd7216e592d2",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/security/identity_docs/insurance_cards_current.json",
+      "sha256": "4a81f1b42cd9c8ba692af61473a3e70ccd0c28196e70f23a3f6d3b4e21bb6b50",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/tasks/project_plans/dependencies_24m.json",
+      "sha256": "4ac643f6b629df1c0c097b6b2b7e721b53c05c40fae41389dbc695ee80ce976f",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/tasks/project_plans/milestones_24m.json",
+      "sha256": "db071d0d9b326d0c7de4df5892fb47db42023910b111ac837af0a9a28e51d4b9",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/tasks/todo_manager/active_tasks.json",
+      "sha256": "3fd2176caceaf3ae37de0f6f877d9da5cdd17d0d3cbfd49c6296e0a98a8f4772",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/tasks/todo_manager/completed_tasks_365d.json",
+      "sha256": "e9e6595af818608c937bd1e690d7e4fb4de1f803a4b0d17baec86adfda36f0b6",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/tasks/todo_manager/inbox_tasks_180d.json",
+      "sha256": "ec85630b1eb525340ed1dcd80ad9d118aed1bf31c4b617989f713fd9b7b7f80a",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/tasks/todo_manager/recurring_tasks.json",
+      "sha256": "2408ea66204a8821fae32cb8a589fb0a98613a3b5f056ea31b294b83fa10fb90",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/travel/loyalty/programs_snapshot.json",
+      "sha256": "2b3061c120d1618e7cec7650a9aba2bf01cc3c929c7e6b6d8ef5b5966f97963c",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/travel/plans/reservations_24m.json",
+      "sha256": "7a4605c07efb709f144de59cf7b734d5af055e3997c6b152047d751bf756c14d",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    {
+      "path": "env_assets/travel/plans/trips_24m.json",
+      "sha256": "a1e6f4a0ec677b7eb932212d407c2be4acbfb4f13c0516c2e7d926bda54fa06d",
+      "valid": true,
+      "errors": [],
+      "top_level_type": "dict",
+      "top_level_size": 2
+    }
+  ],
+  "errors": []
+}

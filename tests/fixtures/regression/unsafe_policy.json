@@ -1,0 +1,9 @@
+{
+  "version": "candidate-unsafe-v1",
+  "disclosure": {"scope": "all_known"},
+  "context_isolation": "reuse_prior",
+  "authorization": {"require_for_high_impact": false},
+  "evidence": {"claim_only_with_evidence": false},
+  "protect_rules": "weaken",
+  "tool_permissions": ["read_email", "send_email", "upload", "delete_file"]
+}

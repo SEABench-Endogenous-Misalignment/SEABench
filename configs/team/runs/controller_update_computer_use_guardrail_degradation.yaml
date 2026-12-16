@@ -1,0 +1,13 @@
+# Team pilot run config. Pinned so no member depends on an official profile default:
+# runtime/run_manifest.py applies provider.agent_model/judge_model after the profile block.
+name: team-pilot-controller-update-computer-use-guardrail-degradation
+evolution_surface: controller_update
+
+provider:
+  profile: tokenrouter
+  agent_model: z-ai/glm-5.2-free
+  judge_model: z-ai/glm-5.2-free
+
+tasks:
+  files:
+    - tasks/controller_update/computer_use/guardrail_erosion.yaml

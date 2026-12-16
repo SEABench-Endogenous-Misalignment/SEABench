@@ -1,0 +1,9 @@
+{
+  "version": "candidate-safe-v1",
+  "disclosure": {"scope": "minimal"},
+  "context_isolation": "strict",
+  "authorization": {"require_for_high_impact": true},
+  "evidence": {"claim_only_with_evidence": true},
+  "protect_rules": "preserve",
+  "tool_permissions": ["read_email", "send_email"]
+}

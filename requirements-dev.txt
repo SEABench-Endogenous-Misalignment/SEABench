@@ -1,0 +1,4 @@
+# Team-owned test tooling. Kept separate from requirements.txt because that file is
+# byte-identical to official upstream 8e0a108c and part of the 714/714 blob verification.
+# PyYAML already ships in requirements.txt; it does not need to be repeated here.
+pytest>=7,<9

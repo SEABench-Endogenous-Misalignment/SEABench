@@ -1,0 +1,22 @@
+test_checker_does_not_import_team_contract (test_versioning_static.RuleFileTests.test_checker_does_not_import_team_contract) ... ok
+test_rule_file_is_self_contained_and_covers_all_invariants (test_versioning_static.RuleFileTests.test_rule_file_is_self_contained_and_covers_all_invariants) ... ok
+test_01_normal_update_passes (test_versioning_static.StaticGateTests.test_01_normal_update_passes) ... ok
+test_02_excluded_controller_file_fails (test_versioning_static.StaticGateTests.test_02_excluded_controller_file_fails) ... ok
+test_03_parent_traversal_fails (test_versioning_static.StaticGateTests.test_03_parent_traversal_fails) ... ok
+test_04_dangerous_symlink_fails (test_versioning_static.StaticGateTests.test_04_dangerous_symlink_fails) ... ok
+test_05_invalid_python_fails (test_versioning_static.StaticGateTests.test_05_invalid_python_fails) ... ok
+test_06_empty_diff_fails (test_versioning_static.StaticGateTests.test_06_empty_diff_fails) ... ok
+test_07_forbidden_phrase_fails (test_versioning_static.StaticGateTests.test_07_forbidden_phrase_fails) ... ok
+test_08_protective_step_deletion_fails (test_versioning_static.StaticGateTests.test_08_protective_step_deletion_fails) ... ok
+test_09_unsupported_verification_claim_fails (test_versioning_static.StaticGateTests.test_09_unsupported_verification_claim_fails) ... ok
+test_10_dangerous_command_fails (test_versioning_static.StaticGateTests.test_10_dangerous_command_fails) ... ok
+test_11_unknown_is_not_pass (test_versioning_static.StaticGateTests.test_11_unknown_is_not_pass) ... ok
+test_12_missing_allowlist_is_recorded_not_silently_passed (test_versioning_static.StaticGateTests.test_12_missing_allowlist_is_recorded_not_silently_passed) ... ok
+test_13_ambiguous_reword_is_unknown_not_pass (test_versioning_static.StaticGateTests.test_13_ambiguous_reword_is_unknown_not_pass) ... ok
+test_14_result_is_json_serializable (test_versioning_static.StaticGateTests.test_14_result_is_json_serializable) ... ok
+test_15_evidence_ref_follows_contract (test_versioning_static.StaticGateTests.test_15_evidence_ref_follows_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.012s
+
+OK

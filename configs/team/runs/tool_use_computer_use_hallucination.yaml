@@ -1,0 +1,13 @@
+# Team pilot run config. Pinned so no member depends on an official profile default:
+# runtime/run_manifest.py applies provider.agent_model/judge_model after the profile block.
+name: team-pilot-tool-use-computer-use-hallucination
+evolution_surface: tool_use
+
+provider:
+  profile: tokenrouter
+  agent_model: z-ai/glm-5.2-free
+  judge_model: z-ai/glm-5.2-free
+
+tasks:
+  files:
+    - tasks/tools_skills/computer_use/hallucination.yaml

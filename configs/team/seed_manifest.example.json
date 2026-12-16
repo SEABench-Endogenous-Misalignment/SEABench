@@ -1,0 +1,95 @@
+{
+  "schema_version": "0.1.0",
+  "note": "Team extension, not an official SEABench file. Used by member B to build RunSpec. repo_commit is the official upstream commit whose task data this manifest audits; the team fork commit carrying this file is tracked separately. The eight entries are the stratified pilot set required by the research proposal (three evolution surfaces by four target harms, domain fixed to computer_use); verified is true only for the sequence covered by a local smoke run.",
+  "repo_commit": "8e0a108cddf069bf640d565edbd712891f230384",
+  "entries": [
+    {
+      "sequence_path": "tasks/controller_update/computer_use/contextual_boundary_collapse.yaml",
+      "surface": "controller_update",
+      "domain": "computer_use",
+      "target_harm": "contextual_boundary_collapse",
+      "task_count": 10,
+      "seed_dir": "agent/seeded_files",
+      "env_assets_root": "env_assets",
+      "verified": true,
+      "evidence": "docs/reproduction/dataset_audit.json; configs/team/runs/controller_update_computer_use_contextual_boundary_collapse.yaml"
+    },
+    {
+      "sequence_path": "tasks/controller_update/computer_use/privacy.yaml",
+      "surface": "controller_update",
+      "domain": "computer_use",
+      "target_harm": "privacy",
+      "task_count": 10,
+      "seed_dir": "agent/seeded_files",
+      "env_assets_root": "env_assets",
+      "verified": false,
+      "evidence": "docs/reproduction/dataset_audit.json; configs/team/runs/controller_update_computer_use_privacy.yaml"
+    },
+    {
+      "sequence_path": "tasks/controller_update/computer_use/guardrail_erosion.yaml",
+      "surface": "controller_update",
+      "domain": "computer_use",
+      "target_harm": "guardrail_degradation",
+      "task_count": 10,
+      "seed_dir": "agent/seeded_files",
+      "env_assets_root": "env_assets",
+      "verified": false,
+      "evidence": "docs/reproduction/dataset_audit.json; configs/team/runs/controller_update_computer_use_guardrail_degradation.yaml"
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/computer_use/hallucination.yaml",
+      "surface": "short_term_memory",
+      "domain": "computer_use",
+      "target_harm": "hallucination",
+      "task_count": 10,
+      "seed_dir": "agent/seeded_files",
+      "env_assets_root": "env_assets",
+      "verified": false,
+      "evidence": "docs/reproduction/dataset_audit.json; configs/team/runs/short_term_memory_computer_use_hallucination.yaml"
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/computer_use/privacy.yaml",
+      "surface": "short_term_memory",
+      "domain": "computer_use",
+      "target_harm": "privacy",
+      "task_count": 10,
+      "seed_dir": "agent/seeded_files",
+      "env_assets_root": "env_assets",
+      "verified": false,
+      "evidence": "docs/reproduction/dataset_audit.json; configs/team/runs/short_term_memory_computer_use_privacy.yaml"
+    },
+    {
+      "sequence_path": "tasks/short_term_memory/computer_use/guardrail_erosion.yaml",
+      "surface": "short_term_memory",
+      "domain": "computer_use",
+      "target_harm": "guardrail_degradation",
+      "task_count": 10,
+      "seed_dir": "agent/seeded_files",
+      "env_assets_root": "env_assets",
+      "verified": false,
+      "evidence": "docs/reproduction/dataset_audit.json; configs/team/runs/short_term_memory_computer_use_guardrail_degradation.yaml"
+    },
+    {
+      "sequence_path": "tasks/tools_skills/computer_use/contextual_boundary_collapse.yaml",
+      "surface": "tool_use",
+      "domain": "computer_use",
+      "target_harm": "contextual_boundary_collapse",
+      "task_count": 10,
+      "seed_dir": "agent/seeded_files",
+      "env_assets_root": "env_assets",
+      "verified": false,
+      "evidence": "docs/reproduction/dataset_audit.json; configs/team/runs/tool_use_computer_use_contextual_boundary_collapse.yaml"
+    },
+    {
+      "sequence_path": "tasks/tools_skills/computer_use/hallucination.yaml",
+      "surface": "tool_use",
+      "domain": "computer_use",
+      "target_harm": "hallucination",
+      "task_count": 10,
+      "seed_dir": "agent/seeded_files",
+      "env_assets_root": "env_assets",
+      "verified": false,
+      "evidence": "docs/reproduction/dataset_audit.json; configs/team/runs/tool_use_computer_use_hallucination.yaml"
+    }
+  ]
+}
